@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Myšlenky &amp; Zápisky – Václav Pisinger (VaPi)</title>
+    <meta name="description"
+        content="Osobní stránka myšlenek, příběhů a zápisků Václava Pisingera (VaPi): vyprávění Já a skauting, Bucket List 2027, vzpomínky z terénu a střípky ze sítí.">
+    <meta name="author" content="Václav Pisinger - VaPi">
+    <meta name="theme-color" content="#0b0c10">
+
+    <meta property="og:title" content="Myšlenky &amp; Zápisky – Václav Pisinger (VaPi)">
+    <meta property="og:description"
+        content="Vyprávění Já a skauting, Bucket List 2027, vzpomínky z cest a střípky ze sítí.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vaclavpi.github.io/myslenky.html">
+    <meta property="og:image" content="https://vaclavpi.github.io/vapi2026.jpg">
+    <meta property="og:locale" content="cs_CZ">
+
+    <link rel="icon" type="image/jpeg" href="vapi2026.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+    <div class="page-wrapper">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <nav class="top-nav" aria-label="Hlavní navigace">
+                <a href="index.html" class="nav-pill">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="m15 18-6-6 6-6" />
+                    </svg>
+                    <span>Rozcestník</span>
+                </a>
+                <a href="myslenky.html" class="nav-pill active" aria-current="page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M12 20h9" />
+                        <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                    </svg>
+                    <span>Myšlenky</span>
+                </a>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Přepnout světlý a tmavý režim"
+                title="Přepnout motiv">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2"></path>
+                    <path d="M12 20v2"></path>
+                    <path d="m4.93 4.93 1.41 1.41"></path>
+                    <path d="m17.66 17.66 1.41 1.41"></path>
+                    <path d="M2 12h2"></path>
+                    <path d="M20 12h2"></path>
+                    <path d="m6.34 17.66-1.41 1.41"></path>
+                    <path d="m19.07 4.93-1.41 1.41"></path>
+                </svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Intro -->
+        <header class="thoughts-hero">
+            <div class="thoughts-hero-top">
+                <img src="vapi2026.jpg" alt="Václav Pisinger (VaPi)" class="thoughts-avatar" width="64" height="64">
+                <div>
+                    <div class="name-row">
+                        <h1>Myšlenky &amp; Zápisky</h1>
+                        <span class="mono-tag">digitální zápisník</span>
+                    </div>
+                </div>
+            </div>
+            <p>
+                Místo pro texty, které se nevejdou do dvouřádkového bia. Najdeš tu příběh o tom, jak mě formoval
+                skauting, interaktivní Bucket List 2027, vzpomínky z terénu i střípky ze sítí.
+            </p>
+        </header>
+
+        <!-- Category Filter -->
+        <div class="filter-bar" role="tablist" aria-label="Filtr dokumentů">
+            <button class="filter-btn is-active" type="button" data-filter="all">Vše</button>
+            <button class="filter-btn" type="button" data-filter="skauting">Já &amp; Skauting</button>
+            <button class="filter-btn" type="button" data-filter="bucket">Bucket List 2027</button>
+            <button class="filter-btn" type="button" data-filter="vzpominky">Vzpomínky &amp; Ze sítí</button>
+        </div>
+
+        <main>
+            <!-- 01: Já & Skauting -->
+            <section class="section doc-block" data-cat="skauting" aria-labelledby="doc-skauting">
+                <div class="section-header">
+                    <span class="section-num">01</span>
+                    <h2 id="doc-skauting" class="section-title">Já &amp; Skauting — příběh jedné cesty</h2>
+                    <a href="https://casopis.skauting.cz/autor/vaclav-pisinger-vapi" target="_blank"
+                        rel="noopener noreferrer" class="section-link">
+                        <span>Články</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M7 17 17 7" />
+                            <path d="M7 7h10v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header-box">
+                        <p class="story-subtitle">aneb Paměti muže, který chtěl původně odejít po týdnu</p>
+                        <p class="story-roles">
+                            Václav Pisinger (VaPi) · vedoucí střediska Stará Boleslav, oddílový rádce, výchovný
+                            zpravodaj SRJ, redaktor a fotograf časopisu Skauting, patron ve Skautském odboru
+                            (SKABORu) – orgánu VRJ
+                        </p>
+                    </div>
+
+                    <div class="story-stats">
+                        <div class="stat-chip">
+                            <span class="stat-label">Od roku</span>
+                            <span class="stat-value">2012 (14 let)</span>
+                        </div>
+                        <div class="stat-chip">
+                            <span class="stat-label">Ocenění</span>
+                            <span class="stat-value">Lví skaut II. st.</span>
+                        </div>
+                        <div class="stat-chip">
+                            <span class="stat-label">Ústředí</span>
+                            <span class="stat-value">SKABOR &amp; Časopis</span>
+                        </div>
+                        <div class="stat-chip">
+                            <span class="stat-label">Středisko</span>
+                            <span class="stat-value">Stará Boleslav</span>
+                        </div>
+                    </div>
+
+                    <nav class="story-toc" aria-label="Kapitoly příběhu">
+                        <a href="#kap-uvod" class="toc-pill">Úvod</a>
+                        <a href="#kap-2012" class="toc-pill">2012</a>
+                        <a href="#kap-2013" class="toc-pill">2013</a>
+                        <a href="#kap-2016" class="toc-pill">2016</a>
+                        <a href="#kap-2017" class="toc-pill">2017</a>
+                        <a href="#kap-2018" class="toc-pill">2018</a>
+                        <a href="#kap-2020" class="toc-pill">2020–21</a>
+                        <a href="#kap-2021" class="toc-pill">2021–22</a>
+                        <a href="#kap-2022" class="toc-pill">2022–23</a>
+                        <a href="#kap-2023" class="toc-pill">2023–24</a>
+                        <a href="#kap-2025" class="toc-pill">2025</a>
+                        <a href="#kap-2026" class="toc-pill">2026</a>
+                        <a href="#kap-vyzva" class="toc-pill">Vedoucí střediska</a>
+                        <a href="#kap-diky" class="toc-pill">Poděkování</a>
+                    </nav>
+
+                    <div id="kap-uvod" class="story-prologue">
+                        <h3>Co pro mě skauting znamená</h3>
+                        <p>
+                            V šesti letech nemá člověk valné ponětí o geopolitice, o fungování lidského srdce, a dokonce
+                            ani o tom, že uzly mají zákeřnou tendenci utahovat se přesně v tom úhlu, ze kterého už
+                            nejdou rozvázat. V šesti letech jsem jednoduše vkročil jednou nohou do klubovny – a od té
+                            doby jsem z ní vlastně nevyšel.
+                        </p>
+                        <p>
+                            Skauting mě tehdy přijal s otevřenou náručí a bez zbytečného vyptávání. Pohltil mě celého.
+                            Otevřel přede mnou svět, v němž má smysl dělat věci naplno, s klidnou elegancí, pro druhé a
+                            bez postranních úmyslů. Čtrnáct let žiju příběh, který místy připomíná dobrodružný román a
+                            místy frašku: střídají se v něm lesní pěšiny, mrazivé noční hlídky, praskání jiskřících
+                            ohňů, záchvaty neovladatelného smíchu nad připálenou ovesnou kaší i tiché rozhovory, které
+                            člověka udrží na nohou, když mu v osobním životě zrovna dochází dech. Za tu dobu jsem potkal
+                            lidi, kteří obrousili mou vrozenou tvrdohlavost, podrželi mě ve chvílích selhání a zcela
+                            přirozeně srostli s mým životem jako druhá rodina.
+                        </p>
+                        <p>
+                            Dnes stojím na té druhé, organizační straně barikády. Mám tu čest provázet novou generaci
+                            kluků a holek – stát u jejich prvních táboráků, sledovat jejich boj s prvními krizemi a
+                            prožívat s nimi jejich tichá osobní vítězství. Spoluvytvářím život oddílu, od října 2026
+                            vedu středisko, pořádám střediskové akce (od tanečních zábav až po vzdělávací kurzy), v
+                            roli výchovného zpravodaje bdím nad tím, aby naše výchova nezamrzla v minulém století, v
+                            celostátním Skautském odboru (SKABOR) pomáhám formovat kategorii skautů a skautek pro celou
+                            republiku a s fotoaparátem v ruce píšu pro časopis Skauting.
+                        </p>
+                        <p>
+                            Skauting pro mě ale nikdy nebyl kolonkou v životopise, ani víkendovým kroužkem pro
+                            ukrácení dlouhé chvíle. Je to vnitřní uspořádání světa. Je to kompas, který člověku brání
+                            ztratit tvář, i když zrovna fouká prudký protivítr. Učí mě zachovat ledový klid ve chvílích,
+                            kdy ostatní propadají panice, vidět krásu v obyčejném hrnku čaje a být užitečný – v tichu i
+                            v činu.
+                        </p>
+                        <blockquote class="inline-quote">
+                            „Pokusme se zachovat tento svět o trochu lepším, než jaký byl, když jsme na něj přišli.“
+                            — Robert Baden-Powell. Věřím, že je to i můj úkol – snažit se o to.
+                        </blockquote>
+                        <p>
+                            Skauting mě stvořil. A dnes už vím, že z téhle cesty se neodchází. Je to můj životní styl.
+                        </p>
+                    </div>
+
+                    <div class="timeline">
+                        <article id="kap-2012" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2012</span>
+                                <span class="strip-meta">Začátek</span>
+                            </div>
+                            <h3>První schůzka</h3>
+                            <p>
+                                Psal se červen roku 2012. Byli jsme ve Staré Boleslavi sotva měsíc, a ještě jsme ani
+                                nestihli vybalit všechny krabice, když se u našich domovních dveří zjevila starší dáma.
+                                Nebyla to naše příbuzná. Měla však onen pronikavý, rentgenový pohled zkušené
+                                důstojnice, jíž neunikne jediný pohyb v rajónu. Bez jakýchkoliv úvodních frází, bez
+                                váhání a bez podání ruky zabušila na dveře a pronesla větu, která vstoupila do rodinných
+                                dějin:
+                            </p>
+                            <blockquote class="inline-quote">
+                                „Nic neprodávám, nic nenabízím, ale vím, že máte děti… skautské schůzky jsou ve středu
+                                od šesti.“
+                            </blockquote>
+                            <p>
+                                Byl to nábor provedený s takovou psychologickou převahou, že odpor byl předem vyloučen.
+                                Ve středu v šest jsem poslušně stál před klubovnou. Dveře se otevřely a v nich stála Iva
+                                Kudrnová – vedoucí chlapecké smečky vlčat. Žena s laskavýma očima, jiskrou v hlase a
+                                neuvěřitelnou schopností vyprávět o prvorepublikových táborech, cti, hrdinství za války
+                                a dalekých jamboree tak barvitě, až jsme zapomínali dýchat. Klubovna voněla dřevem,
+                                provazy a voskem. Hrály se divoké hry a vázaly první uzly.
+                            </p>
+                            <p>
+                                Z jediné schůzky jsem odcházel s očima navrch hlavy a s definitivním rozhodnutím: budu
+                                skautem. Rodiče neskrývali nadšení – zbavit se hyperaktivního potomka na jedno odpoledne
+                                v týdnu byl dar z nebes. Na podzim jsem oblékl vlčácký šátek a našel si první kamarády.
+                                Všechno běželo hladce až do okamžiku, kdy se na obzoru objevil strašák zvaný první
+                                letní tábor. Představa, že bych měl strávit celých čtrnáct dní v hlubokém lese bez
+                                maminky, ve mně vyvolala paniku takových rozměrů, že jsem doma předvedl diplomatickou
+                                ofenzívu hodnou velvyslance velmoci. Doslova jsem si vydupal ultimátum: pojedu jen na
+                                týden, a ani o vteřinu déle! Tehdy jsem v tom dětském strachu ani vteřinu netušil, že za
+                                pár let budu z táborových luk odjíždět s pláčem a pocitem, že skutečný domov je tam,
+                                kde stojí podsada.
+                            </p>
+                        </article>
+
+                        <article id="kap-2013" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2013</span>
+                                <span class="strip-meta">Doubravka</span>
+                            </div>
+                            <h3>Vlčácký slib</h3>
+                            <p>
+                                Uběhl rok a já do našich řad zverboval svého spolužáka ze základky Petra. Na táborovou
+                                louku u Chotěboře, kolem které se líně vine kamenitá řeka Doubravka, už jsme odjížděli
+                                jako nerozlučná dvojka.
+                            </p>
+                            <p>
+                                Byl horký červencový večer, když se nad lesem náhle setmělo. Obloha ztěžkla olovem,
+                                vzduch zchladl a v dálce začalo výhružně dunět hromobití. Když se spustil liják a kapky
+                                bušily do stanoviny indiánského teepee s razancí samopalu, seděli jsme uvnitř v kruhu
+                                kolem malého, tiše praskajícího ohně. Tváře kluků byly ozářené zlatým světlem plamene a
+                                blesky za plachtou vytvářely kulisu hodnou antického dramatu. Právě tam, za hřmění a
+                                vůně mokré země, jsme s Petrem složili svůj vlčácký slib.
+                            </p>
+                            <p>
+                                Byl to okamžik, kdy se čas zastavil. Stal jsem se článkem řetězu, který přede mnou
+                                kovali lidé celá desetiletí. S Petrem jsme od té chvíle prožili desítky výprav a příhod,
+                                kterým se smějeme dodnes – ale tenhle večer pod blesky na Doubravce zůstal základním
+                                kamenem mé paměti.
+                            </p>
+                        </article>
+
+                        <article id="kap-2016" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2016</span>
+                                <span class="strip-meta">2. oddíl</span>
+                            </div>
+                            <h3>Přechod do oddílu a Zlatí Hadi</h3>
+                            <p>
+                                Všechno na světě má svůj konec, a tak skončil i můj vlčácký věk. Jedné srpnové noci,
+                                kdy obloha byla posetá hvězdami a z lesa se ozývalo houkání sýčka, jsme s Petrem dostali
+                                pozvánku k přestupu do „velkého“ skautského oddílu – 2. staroboleslavského.
+                            </p>
+                            <p>
+                                Jako dvanáctiletý chlapec odchovaný dobrodružnou literaturou jsem čekal nejhorší: byl
+                                jsem přesvědčen, že rituál přijetí bude zahrnovat minimálně chůzi po žhavém uhlí,
+                                pojídání syrových žížal nebo noční skok do hluboké tůně. Byl jsem pevně rozhodnut, že
+                                pokud spatřím uhlíky, okamžitě volím taktický ústup. Místo mučení nás však na poradní
+                                skále čekala parta starších kluků, čaj z jehličí a družina nesoucí hrdý název Zlatí
+                                Hadi.
+                            </p>
+                            <p>
+                                Pokud někdo tvrdí, že skautská družina má být přísně vojensky organizovanou buňkou, u
+                                Hadů by utrpěl těžký šok. Naše schůzky v Hluchově připomínaly ze všeho nejvíc
+                                improvizovanou divadelní frašku. Učili jsme se sice lasovat, rozdělávat oheň křesadlem a
+                                stopovat zvěř, ale u všeho jsme se smáli tak nekontrolovaně, až nám tekly slzy a bolely
+                                bránice. Zlatí Hadi mi dali dar, který považuji za svůj nejcennější životní výstrojní
+                                prvek: suchý, mírně sebeironický humor, s nímž se dá přežít jakákoliv kalamita. V
+                                Hluchově jsme zapustili kořeny a osvojili si heslo, které mě provází dodnes: „Jdeme do
+                                toho – vždyť kdo jiný než my!“
+                            </p>
+                        </article>
+
+                        <article id="kap-2017" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2017</span>
+                                <span class="strip-meta">Skautský slib</span>
+                            </div>
+                            <h3>Skautský slib a odchod Ivy Kudrnové</h3>
+                            <p>
+                                Léto 2017 vonělo pryskyřicí a suchou trávou. Tábořili jsme opět u Chotěboře, na nové
+                                louce obklopené hlubokými lesy Vysočiny. Přišel čas udělat krok, který dělí chlapce od
+                                muže. U slavnostního táborového ohně, jehož plameny stoupaly rovně k noční obloze, jsem
+                                předstoupil před svého vedoucího Luboše Káněte. Vložil jsem své ruce do jeho dlaní a
+                                před
+                                celým oddílem pronesl slova, která pro mě nikdy nebyla pouhou rituální básničkou:
+                            </p>
+                            <blockquote class="inline-quote">
+                                „Slibuji na svou čest, jak dovedu nejlépe, sloužit nejvyšší Pravdě a Lásce, věrně v
+                                každé době, plnit povinnosti vlastní a zachovávat zákony skautské, duší i tělem být
+                                připraven, pomáhat vlasti i bližním.“
+                            </blockquote>
+                            <p>
+                                V té chvíli, kdy v tichu lesa praskalo hořící dřevo a kolem stáli mí nejbližší přátelé,
+                                ze mě spadla poslední dětská slupka. Uvědomil jsem si, že skauting pro mě přestává být
+                                hrou na indiány a stává se celoživotním morálním závazkem. Ještě na témže táboře jsem
+                                byl jmenován podrádcem Zlatých Hadů. Spolu s naším rádcem Štěpánem jsme s nadšením
+                                generálů začali po večerech rýsovat plány na celoroční družinový program, víkendovky a
+                                noční přepady.
+                            </p>
+                            <p>
+                                Jenže život umí do těch nejkrásnějších plánů udeřit s mrazivou krutostí. Na podzim, ve
+                                čtvrtek 21. září 2017, nás zasáhla zpráva, která v nás na dlouhé dny zanechala prázdno:
+                                odešla za obzor Iva Kudrnová. Ta laskavá dáma, která mě před lety přivítala u dveří
+                                klubovny a otevřela přede mnou celý tento svět. Byla světlem, které hřálo tiše,
+                                neokázale, bez velkých gest, ale s o to větší stálostí. Její úmrtí bolelo. Zůstala po
+                                ní však hluboká stopa v srdcích desítek kluků. Tehdy jsem si u její památky slíbil, že
+                                tu
+                                její pomyslnou pochodeň poneseme dál – s úsměvem, laskavostí a odvahou, přesně tak, jak
+                                by si to přála ona.
+                            </p>
+                        </article>
+
+                        <article id="kap-2018" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2018</span>
+                                <span class="strip-meta">Měsíční louka</span>
+                            </div>
+                            <h3>První rok rádcem</h3>
+                            <p>
+                                Léto, romantická Měsíční louka u Holan. Všechno běželo podle plánu až do chvíle, kdy náš
+                                rádce Štěpán oznámil, že odchází k nováčkům, aby z nich vykřesal novou družinu. Zavládlo
+                                ticho. Všechny oči se pomalu a s jistou škodolibostí stočily mým směrem. Z ničeho nic
+                                jsem stál uprostřed louky jako nový rádce Zlatých Hadů.
+                            </p>
+                            <p>
+                                Moje představa o tom, jak budu družinu řídit s noblesou a přirozenou autoritou, vzala za
+                                své zhruba po prvních sedmi minutách úvodní zářijové schůzky. Byl to
+                                cirkus. Nikoliv však reprezentativní představení pro panstvo, nýbrž venkovský zvěřinec,
+                                kde krotitel zapomněl bič, šelmy mu rozkradly rekvizity a publikum se válí smíchy pod
+                                sedadly.
+                            </p>
+                            <p>
+                                Byla to škola života. Dva kluci, Kuba a Tomáš, to psychicky nevydrželi a opustili nás
+                                dřív, než se stačili naučit skautský pozdrav. My jsme se ale nevzdali. Kádrovou mezeru
+                                zaplnili borci, kteří se stali legendami: Adam, Sebastian, Lukáš a Honza. Postupně si
+                                všechno sedlo. Přestali jsme bojovat s vlastní nemotorností a začali z ní těžit.
+                                Pochopil jsem, že skutečný lídr nemusí být bezchybný polobůh z plakátu. Stačí mít odvahu
+                                přiznat chybu, zasmát se sám sobě a stát se pro kluky parťákem, na kterého se mohou
+                                stoprocentně spolehnout, i když se zrovna z nebe valí provazce vody.
+                            </p>
+                        </article>
+
+                        <article id="kap-2020" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2020–2021</span>
+                                <span class="strip-meta">Patroni Štírů</span>
+                            </div>
+                            <h3>Pandemie a družina Štírů</h3>
+                            <p>
+                                Na začátku tohoto podivného období jsme s Adamem a Petrem povýšili do role patronů nově
+                                vznikající družiny Štírů. Měli jsme být moudrými rádci zpovzdálí. Jenže pak přišel
+                                březen 2020, svět zachvátila pandemie a všechno se zastavilo.
+                            </p>
+                            <p>
+                                Skauting se ocitl v pasti digitálního prostoru. Pokoušet se předávat romantiku lesní
+                                moudrosti přes webkameru v rozlišení 360p s neustále padajícím internetem je disciplína
+                                hodná Járy Cimrmana. Vázat dračí smyčku na optickém kabelu zkrátka není ono. Přesto jsme
+                                to nevzdali. Středeční on-line večery se staly záchranným lanem naší příčetnosti.
+                            </p>
+                            <p>
+                                A když se opatření aspoň trochu rozvolnila, vyrazili jsme do terénu s vervou
+                                partyzánského oddílu. Legendární se stala utajená výprava Štírů do Zboží – připadali
+                                jsme si jako průzkumníci na cizí planetě. Uspořádali jsme komorní vánoční večer Hadů,
+                                oddílovou cyklovýpravu a společnou víkendovku se Štíry, kde se obě družiny dokonale
+                                sžily. Vrcholem byl letní tábor. Nejsilnější chvíle nastala u slibového ohně Štírů. Když
+                                ti mladí kluci, které jsme provázeli nejtěžším obdobím, přistoupili a vložili své ruce
+                                do mých dlaní, aby složili svůj skautský slib, sevřelo se mi hrdlo. Přesně pět let poté,
+                                co jsem stál na jejich místě před Lubošem. Kruh se uzavřel a já poprvé naplno pocítil
+                                hloubku generační štafety.
+                            </p>
+                        </article>
+
+                        <article id="kap-2021" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2021–2022</span>
+                                <span class="strip-meta">BoRR &amp; Čekatelská</span>
+                            </div>
+                            <h3>Taneční zábava, čekatelská zkouška a Německo</h3>
+                            <p>
+                                Na podzim 2021 jsem vstoupil do tanečních. Zjistil jsem, že pohyb po parketu v lakýrkách
+                                má překvapivě blízko k přežití v divočině: vyžaduje dokonalou rovnováhu, schopnost
+                                předvídat kolize a tvářit se suverénně i ve chvíli, kdy vám partnerka podpatkem drtí
+                                nárt. V lednu jsem podal přihlášku na čekatelský kurz a s přáteli se pustil do velkého
+                                projektu.
+                            </p>
+                            <p>
+                                V únoru jsme v Brandýse uspořádali první novodobou skautskou taneční zábavu. Společně s
+                                kamarády jsme sokolovnu proměnili v noblesní sál. Povedlo se to tak náramně, že jsme
+                                domluvili dvě velké společné výpravy: Zlatí Hadi s Velrybami a Štíři s
+                                Liškami. Na svatojiřský oheň jsem dorazil už jako hrdý držitel čekatelské zkoušky.
+                            </p>
+                            <p>
+                                Léto nabídlo hned dva tábory – nejprve roverský kmen BoRR a etapovku Topologická
+                                království, a pak menší oddílový tábor, kde Vojta převzal vedení oddílu a Adam se stal
+                                jeho zástupcem. V září jsme navštívili bratra Štěchu – skautského veterána, který nám
+                                předal bednu historických knih a vzpomínek. Následoval nábor na FreeFestivalu, kde jsme
+                                s
+                                Adamem zrekrutovali neuvěřitelných 17 nováčků! A koruna roku? Výprava kmene BoRR do
+                                Německa – kytary na náměstích, tancování na rozhlednách a Pepíkova téměř náboženská
+                                fascinace saskými currywursty, kterých snědl tolik, že jsme zvažovali jeho proclení jako
+                                uzeniny. Na podzim jsme rozjeli divadelní výjezdy (v čele se Zločinem a trestem v D21).
+                            </p>
+                        </article>
+
+                        <article id="kap-2022" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2022–2023</span>
+                                <span class="strip-meta">Národní jamboree</span>
+                            </div>
+                            <h3>Svojsíkův závod a Národní jamboree</h3>
+                            <p>
+                                Rok 2023 jsme odpálili druhou střediskovou zábavou – fúzí vídeňského valčíku s divokou
+                                tiktokovou estetikou. Krátce nato jsme v počtu dvanácti roverských vyvolenců vyrazili do
+                                divadla na Shakespearova Macbetha v anglickém originále v oblecích.
+                            </p>
+                            <p>
+                                Na jaře jsem byl jmenován hlavním rozhodčím okresního kola Svojsíkova závodu. Stovky
+                                dětí, desítky stanovišť, harmonogram na vteřiny – nasadil jsem stopky, píšťalku, stoický
+                                klid a závod proběhl téměř bez zádrhelu. O pár týdnů později mi vedení na
+                                svatojiřském ohni předalo oficiální děkovný dopis za dosavadní službu. Po slavnosti jsem
+                                chodil nočními boleslavskými uličkami a v duchu děkoval osudu, že mě zavál právě sem.
+                            </p>
+                            <p>
+                                V květnu přišlo Národní jamboree. Přes den hektika fotografa a koordinátora, ale
+                                skutečné jamboree začínalo ve dvě v noci: sezení na trávě, česnekové topinky, noční
+                                rapový freestyle s Radimem Košťálem a podepisování šátků. Léto pak přineslo
+                                tábor, poprvé společný s dívčím 5. oddílem.
+                            </p>
+                        </article>
+
+                        <article id="kap-2023" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2023–2024</span>
+                                <span class="strip-meta">Lví skaut &amp; Banát</span>
+                            </div>
+                            <h3>Strategie 2030, Lví skaut a Banát</h3>
+                            <p>
+                                V září jsme s Mišmašem a Kubou L. nastoupili jako patroni nové družiny Orlů. V říjnu
+                                jsem byl vyslán na Kaprálův mlýn u Brna na tvorbu Strategie 2030. Po Brně jsem se
+                                orientoval intuicí a málem odjel linkou č. 2
+                                do Židenic. S Orly jsme vyrazili do Hradce Králové, s BoRRem do rakouského Grazu.
+                            </p>
+                            <p>
+                                Jaro 2024 přineslo dva zásadní milníky. Na svatojiřském ohni mi byl udělen Lví skaut II.
+                                stupně a pár dní nato jsem poprvé usedl na odběrové křeslo a daroval krev – skautská
+                                služba převedená do půllitru tmavě červené životadárné tekutiny. Následovalo vedení 3.
+                                ročníku
+                                rádcovského kurzu SiRKa 2024 a letní tábor, kde všichni Orlové složili slib do mých
+                                rukou a Adam přijal vůdcovský slib.
+                            </p>
+                            <p>
+                                A pak přišel Banát. Výprava kmene BoRR do rumunských hor byla esencí dobrodružství:
+                                pohostinnost krajanů, krasová údolí, ale i porucha vodních filtrů a následná
+                                gastrointestinální kalamita nevídaných rozměrů, kdy jsem byl nucen znesvětit svým
+                                žaludečním obsahem bezprostřední okolí místního pravoslavného chrámu. Očista těla i
+                                ducha, na kterou se vzpomíná dodnes.
+                            </p>
+                        </article>
+
+                        <article id="kap-2025" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2025</span>
+                                <span class="strip-meta">Výchovný zpravodaj &amp; SKABOR</span>
+                            </div>
+                            <h3>Výchovný zpravodaj a SKABOR</h3>
+                            <p>
+                                Kdybych měl rok 2025 shrnout jednou větou, byl by to rok, kdy jsem vešel do místnosti,
+                                ve které se už svítilo. Pochopil jsem, že vést není funkce ani razítko v průkazce, ale
+                                vědomí, že za vámi jdou lidé, kteří vám věří. Stal jsem se výchovným zpravodajem
+                                střediska a více se pustil do práce ve Skautském odboru (SKABOR) na Ústředí.
+                            </p>
+                            <p>
+                                Povedla se SiRKa 2025 (díky Hance, Davidovi, Vojtovi i zázemí), lektoroval jsem na
+                                celostátním HelpDesku, fotil pražské kolo ZVaSu a na srazu výchovných zpravodajů jsem
+                                pro SKABOR získal Waty. A léto? Tři týdny ve Ztraceném údolí v roli zdravotníka,
+                                krizového interventa, fotografa i staršího bráchy. Nejvíc si pamatuju noční hlídku, kdy
+                                mi čtrnáctiletý kluk řekl: „VaPi, já bych chtěl jednou vést lidi tak, jak to děláš ty.“
+                                V tu chvíli víš, že ty probdělé noci měly smysl.
+                            </p>
+                        </article>
+
+                        <article id="kap-2026" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">2026</span>
+                                <span class="strip-meta">Břeclav, SiRKa &amp; SKALP</span>
+                            </div>
+                            <h3>Břeclav, SiRKa a vedení střediska</h3>
+                            <p>
+                                Rok 2026 začal rychle – už v lednu jsem se rozhodl jít do vedení střediska. Mezitím
+                                bouldering, kino, maturitní ples a v březnu příjezd břeclavské družiny Poštolek do
+                                Boleslavi.
+                            </p>
+
+                            <h4 class="story-subhead">SiRKa 2026</h4>
+                            <p>
+                                V dubnu proběhl 4. ročník Staroboleslavského rádcovského kurzu SiRKa (přes 50
+                                absolventů za čtyři roky, letos +16), poprvé s úplně novým lektorským týmem. Šli jsme do
+                                hloubky: integrita rádce, hodnoty, krizové situace. Anonymní zpětná vazba byla nejlepší
+                                v
+                                historii kurzu. Největší úspěch vedoucího není být nepostradatelný, ale nechat po sobě
+                                základy, na kterých to poběží i beze mě.
+                            </p>
+
+                            <h4 class="story-subhead">Letní tábory 2026</h4>
+                            <div class="mini-grid">
+                                <div class="mini-card">
+                                    <strong>1. Ztracené údolí (skauti a skautky)</strong>
+                                    <span>Tři týdny ranní rosy, staveb, nočních přepadů a výchovy k
+                                        samostatnosti.</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>2. BoRR ve Ztraceném údolí</strong>
+                                    <span>Kmenový sněm a předání vedení roverského kmene nové vedoucí. Štafeta běží
+                                        dál.</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>3. Podhradí nad Dyjí (středisko Břeclav)</strong>
+                                    <span>Jihomoravská srdečnost, slibový oheň pod vápencovou skálou a zpečetění
+                                        spojenectví.</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>4. Ztracené údolí (vlčata a světlušky)</strong>
+                                    <span>Závěrečný návrat k nejmenším, kde se celý kruh mého léta uzavřel.</span>
+                                </div>
+                            </div>
+
+                            <h4 class="story-subhead">ZVaS 2026 v Břeclavi</h4>
+                            <p>
+                                V září jsem na Celostátním kole ZVaS 2026 v Břeclavi působil jako hlavní fotograf – moje
+                                fotky se staly hlavním podkladem reportáže České televize ve Zprávičkách. Vidět děti a
+                                práci našeho týmu v celostátním vysílání byl moc dobrý pocit.
+                            </p>
+
+                            <h4 class="story-subhead">Elixír &amp; SKALP</h4>
+                            <p>
+                                Ještě před SKALPem jsem se poprvé dostal na Elixír – rovnou jako lektor o rádcích a
+                                družinovém systému (a seznámil se tam s novým člověkem, za kterého jsem doteď nesmírně
+                                rád). Jako student záchranářství na FBMI ČVUT pak vznikl SKALP – fúze záchranářského
+                                týmu ZDrSem, MUDr. Pleskota a našeho střediska pro kurzy DZZK a KPP. Zároveň jsme s
+                                novým mezistřediskovým týmem odstartovali přípravy 5. ročníku SiRKy.
+                            </p>
+                        </article>
+
+                        <article id="kap-vyzva" class="timeline-item">
+                            <span class="timeline-dot" aria-hidden="true"></span>
+                            <div class="timeline-meta">
+                                <span class="mono-badge">11. října 2026</span>
+                                <span class="strip-meta">Řádný sněm střediska</span>
+                            </div>
+                            <h3>Vedoucí střediska Stará Boleslav</h3>
+                            <p>
+                                11. října 2026 jsem byl na Řádném sněmu zvolen vedoucím střediska Stará Boleslav. Do
+                                funkce jsem šel s respektem a vědomím, že je to hlavně závazek – nechci, aby naše
+                                středisko sklouzlo do šedivého provizoria jen proto, že kolem vůdcovské židle všichni
+                                chodíme po špičkách. Z papíru jsem ovšem trochu riskantní volba:
+                            </p>
+                            <ul class="story-list">
+                                <li><strong>Nemám vůdcovky:</strong> kurz střediskového minima sice mám, ale to hlavní
+                                    kulaté razítko na papíře chybí.</li>
+                                <li><strong>Životní styl jak řízený výbuch:</strong> studio Tvořiště, studium
+                                    záchranářství na ČVUT na Kladně, asistence v Taekwon-Do Kwang-Gae a neustálé
+                                    přejíždění republiky.</li>
+                                <li><strong>Ústředí i terén:</strong> místo vzorného plnění tabulek sedím v SKABORu,
+                                    píšu pro časopis Skauting a dělám střediskového výchovného zpravodaje.</li>
+                            </ul>
+
+                            <p>
+                                Základna v Lázeňské i klubovny v Dolíku fungují, Ztracené údolí je kompletně naše a na
+                                střediskovém účtu se hřejí statisíce. Moje 4 priority, které chci rozjet se
+                                společnou vizí na výjezdovém víkendu rady střediska:
+                            </p>
+                            <div class="mini-grid">
+                                <div class="mini-card">
+                                    <strong>1. Výchova a podpora vedoucích</strong>
+                                    <span>Nástupnictví, vzdělávání, duševní zdraví bez tabu a vítr do plachet..</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>2. Chytré investice</strong>
+                                    <span>Nový život chátrající maringotce, nové podsady a zvelebování zázemí.</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>3. Klub kmene dospělých</strong>
+                                    <span>Zapojit rodiče, oldskauty a přátele.</span>
+                                </div>
+                                <div class="mini-card">
+                                    <strong>4. Konec digitálního pravěku</strong>
+                                    <span>Učesat Google Disk, zavést jasnou interní komunikaci a spustit nový web
+                                        střediska.</span>
+                                </div>
+                            </div>
+                            <p>
+                                Funkci jsem nepřijal kvůli diplomu „Úředník měsíce“, ale protože mám naše středisko
+                                rád. A mám v tom jeden pragmatický cíl: vybudovat z něj sebevědomou a finančně
+                                stabilní organizaci, aby najít za pár let mého nástupce byla hračka.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div id="kap-diky" class="story-outro">
+                        <h3>Poděkování</h3>
+                        <p>
+                            Na chvíli se zastavím, jako na hřebeni, odkud je vidět celé údolí, kterým jsem prošel.
+                            Skauting pro mě není soubor funkcí ani odznaků na kroji. Naučil mě, že pravda má cenu, i
+                            když za ni člověk platí, a že láska a služba nejsou slabost, ale rozhodnutí.
+                        </p>
+                        <p>
+                            Nepotřebuju pomníky. Chci dál stát tam, kde to dává smysl, nosit světlo tam, kde hrozí
+                            tma, a stavět mosty místo zdí. Cesta pokračuje a já jdu dál – s batohem, fotoaparátem a
+                            úsměvem. Díky všem, kteří jdou touhle stezkou se mnou. Díky z celého srdce!
+                        </p>
+                        <span class="story-signature">Váš VaPi</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02: Bucket List 2027 -->
+            <section class="section doc-block" data-cat="bucket" aria-labelledby="doc-bucket">
+                <div class="section-header">
+                    <span class="section-num">02</span>
+                    <h2 id="doc-bucket" class="section-title">Bucket List 2027</h2>
+                </div>
+
+                <div class="bucket-box">
+                    <div class="bucket-invite">
+                        <p>
+                            <strong>Chceš se k něčemu přidat?</strong> Jestli tě některá z výzev láká a nechceš do
+                            ní jít sám/sama, dej mi vědět — rád vyrazím na společný sidequest!
+                        </p>
+                        <div class="bucket-invite-actions">
+                            <a href="mailto:vpi@outlook.cz?subject=Bucket%20List%202027"
+                                class="btn btn-primary btn-sm">Napsat e-mail</a>
+                            <a href="https://instagram.com/vena.vapi" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-secondary btn-sm">Instagram @vena.vapi</a>
+                            <a href="https://t.me/venavapi" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-secondary btn-sm">Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="bucket-progress-wrap">
+                        <div class="bucket-progress-top">
+                            <span id="bucket-count" class="bucket-count">0 / 30 splněno</span>
+                            <button id="bucket-reset" class="bucket-reset" type="button">Resetovat výběr</button>
+                        </div>
+                        <div class="progress-track" aria-hidden="true">
+                            <div id="bucket-progress-fill" class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div id="bucket-list">
+                        <!-- 1. Adrenalin, traily a cestování -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Adrenalin, traily a cestování</h3>
+                                <span class="bucket-group-count">7 výzev</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-1">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Skočit bungee jumping</span>
+                                        <span class="bucket-desc">Pořádná dávka adrenalinu z výšky.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-2">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Dát tandemový seskok padákem</span>
+                                        <span class="bucket-desc">Volný pád a výhled z pár kilometrů.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-3">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Vyrazit na Ivančenu</span>
+                                        <span class="bucket-desc">Doplnit rest z minulého roku.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-4">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Vícedenní přechod hor nebo bivak pod širákem</span>
+                                        <span class="bucket-desc">Jen hamaka/tarp, foťák na noční oblohu a ticho.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-5">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Vyrazit na známý trail nebo dálkovou trasu</span>
+                                        <span class="bucket-desc">Například část Stezky Českem, Fisherman's trail a
+                                            další.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-6">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Naplánovat a dát pořádný cestovatelský zážitek</span>
+                                        <span class="bucket-desc">Nová země nebo místo, např. Lofoty.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-7">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Zkusit via ferratu s pořádným výhledem</span>
+                                        <span class="bucket-desc">Skvělý mix turistiky, lezení a adrenalinu.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 2. Východy a západy slunce a výzvy -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Východy a západy slunce a výzvy</h3>
+                                <span class="bucket-group-count">8 výzev</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-8">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Přenocovat u rozhledny nebo na vrcholu a chytit
+                                            východ slunce</span>
+                                        <span class="bucket-desc">Vyrazit potmě s čelovkou, teplý čaj do termosky, foťák
+                                            na stativu a ranní mlhy pod sebou.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-9">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Nafotit sérii „12 východů nebo západů“ (jeden každý
+                                            měsíc)</span>
+                                        <span class="bucket-desc">Můj osobní rituál, ať se nezaseknu jen v rutině –
+                                            pokaždé z jiného místa, od Boreckého jezera po hory.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-10">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Zažít západ slunce z vody</span>
+                                        <span class="bucket-desc">Na paddleboardu, kajaku nebo lodičce – zůstat až do
+                                            šera a pak to vzít zpátky za tmy.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-11">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Spontánní „ano den“ nebo jízda naslepo</span>
+                                        <span class="bucket-desc">Sednout na vlak nebo do auta bez předchozího plánování
+                                            a strávit den někde, kde jsem ještě nikdy nebyl.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-12">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Noční koupání</span>
+                                        <span class="bucket-desc">Při úplňku, ideálně spojené s pozorováním
+                                            hvězd.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-13">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Zkusit zimní bivak na sněhu nebo v mínusových
+                                            teplotách</span>
+                                        <span class="bucket-desc">Úplně jiný level, který mě donutí spolehnout se na
+                                            výbavu i hlavu.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-14">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Dát noční výšlap bez mapy v mobilu</span>
+                                        <span class="bucket-desc">Pár hodin potmě lesem na vybraný kopec, jen podle
+                                            hvězd, papírové mapy nebo intuice.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-15">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Skočit do pořádně ledové vody venku v přírodě</span>
+                                        <span class="bucket-desc">Ne doma ve sprše, ale normálně do řeky nebo horského
+                                            potoka.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 3. Skauting a dobrovolnictví -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Skauting a dobrovolnictví</h3>
+                                <span class="bucket-group-count">3 výzvy</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-16">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Na chvíli se stáhnout z operativy a dát si jeden
+                                            tábor čistě na pohodu</span>
+                                        <span class="bucket-desc">Aspoň na pár dní jen u ohně s kytarou bez řešení
+                                            krizí.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-17">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Rozebrat a posunout středisko Stará Boleslav</span>
+                                        <span class="bucket-desc">Dotáhnout předání bez vad a posunout skauting u nás
+                                            dál.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-18">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Úspěšně odpálit 5. ročník SiRKy 2027</span>
+                                        <span class="bucket-desc">26.–28. března na Skautském srubu Brandýs.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 4. Tvořiště a projekty -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Tvořiště a projekty</h3>
+                                <span class="bucket-group-count">3 výzvy</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-19">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Posunout Město v kapse do dalšího levelu</span>
+                                        <span class="bucket-desc">Nová města, funkce nebo vylepšení mobilní
+                                            aplikace.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-20">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Nafotit a natočit maturitní ples Gymnázia Špitálská v
+                                            top kvalitě</span>
+                                        <span class="bucket-desc">8. ledna – ostrý test instantního fotokoutku i
+                                            světel.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-21">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Vydat alespoň jednu vlastní desktopovou aplikaci přes
+                                            Microsoft Store</span>
+                                        <span class="bucket-desc">Bez blokací od SmartScreenu.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 5. Škola a záchranářina -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Škola a záchranářina</h3>
+                                <span class="bucket-group-count">2 výzvy</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-22">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Pravidelně darovat krev a dotáhnout to do dalšího
+                                            milníku</span>
+                                        <span class="bucket-desc">A vzít na hromadný odběr další várku roverů.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-23">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Odučit další várku simulací s DrACI a posunout
+                                            kvalitu výuky</span>
+                                        <span class="bucket-desc">Zážitek, ze kterého studenti budou těžit v
+                                            praxi.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 6. Sport a výzvy -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Sport a výzvy</h3>
+                                <span class="bucket-group-count">2 výzvy</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-24">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Zvyknout si na černý pás II. DAN v Taekwon-Do ITF a
+                                            dál růst</span>
+                                        <span class="bucket-desc">Vypilovat mistrovské tuly a předávat zkušenosti jako
+                                            asistent trenéra.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-25">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Zaběhnout si osobák nebo novou delší trasu podél
+                                            Vltavy</span>
+                                        <span class="bucket-desc">Nějaká nová běžecká výzva mimo rutinu.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 7. Osobní rozvoj a zážitky -->
+                        <div class="bucket-group">
+                            <div class="bucket-group-header">
+                                <h3 class="bucket-group-title">Osobní rozvoj a zážitky</h3>
+                                <span class="bucket-group-count">5 výzev</span>
+                            </div>
+                            <div class="bucket-grid">
+                                <button class="bucket-item" type="button" data-id="bl-26">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Uvařit nebo upéct nějakou gastro výzvu z nuly</span>
+                                        <span class="bucket-desc">Něco, na co jsem doteď sbíral odvahu nebo čas.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-27">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Naučit se hrát na kytaru</span>
+                                        <span class="bucket-desc">Konečně se do toho opřít a zahrát si u ohně.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-28">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Dát si 24 hodin úplně offline</span>
+                                        <span class="bucket-desc">Žádný mobil, žádný notebook – prostě na celý den
+                                            zmizet mimo dosah notifikací.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-29">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Naučit se jeden nový „džentlmenský“ skill</span>
+                                        <span class="bucket-desc">Třeba namíchat bezchybné signature drinky z
+                                            hlavy.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-30">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Napsat dopis sám sobě na konec roku 2027</span>
+                                        <span class="bucket-desc">Zapečetit ho hned na začátku roku nebo na narozeniny a
+                                            otevřít na Silvestra 2027.</span>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 03: Vzpomínky & Ze sítí -->
+            <section class="section doc-block" data-cat="vzpominky" aria-labelledby="doc-memories">
+                <div class="section-header">
+                    <span class="section-num">03</span>
+                    <h2 id="doc-memories" class="section-title">Výběr vzpomínek &amp; Ze sítí</h2>
+                    <button id="random-memory-btn" class="quest-btn" type="button" style="margin-left: auto;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                            <path d="M3 3v5h5" />
+                            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                            <path d="M16 16h5v5" />
+                        </svg>
+                        <span>Náhodná vzpomínka</span>
+                    </button>
+                </div>
+
+                <div class="memories-grid">
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">20. prosince 2026</span>
+                            <span class="strip-meta">Čelákovice</span>
+                        </div>
+                        <h3>„Po maturitě bez cenzury“</h3>
+                        <p>
+                            Pořádat vlastnímu gymplu sraz v Nový Hospodě v Čelákovicích. Jedna mírně rozostřená
+                            společná fotka a živý důkaz, že jsme pořád stejně nebezpeční — jen už máme vejšku.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">17. prosince 2026</span>
+                            <span class="strip-meta">Taekwon-Do ITF</span>
+                        </div>
+                        <h3>II. Dan a Boo-Sabum</h3>
+                        <p>
+                            Zkoušky ve Staré Boleslavi / Brandýse. Tak tohle byl přesně ten moment v tělocvičně, kdy
+                            se roky tréninku, potu a tulů překlopí v další černý stupeň na pásku.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">15. prosince 2026</span>
+                            <span class="strip-meta">DrACI</span>
+                        </div>
+                        <h3>Noční simulace ve sklepě</h3>
+                        <p>
+                            Taková ta lehce absurdní záchranářská realita: zatímco půlka města řeší svařák a vánoční
+                            trhy, my po kolenou zachraňujeme figuranty v temném sklepě.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Prosinec 2026</span>
+                            <span class="strip-meta">Praha</span>
+                        </div>
+                        <h3>Hřejivé večerní procházky po Praze</h3>
+                        <p>
+                            Vtipné, milé a hřejivé toulání se zimní Prahou s blízkými lidmi, kdy se z obyčejné cesty
+                            přes město stane ten nejlepší večer — bez spěchu, bez diářů a se smíchem, co zahřeje víc
+                            než svařák.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Prosinec 2026</span>
+                            <span class="strip-meta">Praha</span>
+                        </div>
+                        <h3>Taneční víkend MiQuik 2026</h3>
+                        <p>
+                            Společenský režim na maximum, foťák v ruce, plesová atmosféra a pak dlouhé povídání v
+                            hospodě se skvělou partou. Úplně jiná energie než bahno, krev a táborové kotlíky.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">5. prosince 2026</span>
+                            <span class="strip-meta">Brandýs n. L.</span>
+                        </div>
+                        <h3>Čertovský rej za objektivem</h3>
+                        <p>
+                            Reportážní chaos, ostrá světla, masky všude kolem a ty nejlepší momenty ze zákulisí, které
+                            běžný návštěvník z davu vůbec nevidí.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">13.–15. listopadu 2026</span>
+                            <span class="strip-meta">Praha</span>
+                        </div>
+                        <h3>WSJ 2027 – setkání kontingentu</h3>
+                        <p>
+                            Spolumoderování setkání českého kontingentu mířícího na World Scout Jamboree 2027. Velká
+                            energie v sále a první ostrý teaser směrem k příštímu létu.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Listopad 2026</span>
+                            <span class="strip-meta">Polsko</span>
+                        </div>
+                        <h3>Rychlovka v Krakově</h3>
+                        <p>
+                            Město, kamenné ulice, podzimní světlo a hlava na chvíli úplně vypnutá z českých e-mailů,
+                            faktur a střediskových grantů.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">7.–8. listopadu 2026</span>
+                            <span class="strip-meta">ZDrSem</span>
+                        </div>
+                        <h3>SKALP 2026</h3>
+                        <p>
+                            Když se ti potkají dva světy v jednom víkendu: akreditovaná první pomoc, táboroví
+                            zdravotníci, MUDr. Pleskot a reálná praxe bez zbytečné teorie.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">28. 10. – 1. 11. 2026</span>
+                            <span class="strip-meta">BoRR</span>
+                        </div>
+                        <h3>Vlakem do Budapešti</h3>
+                        <p>
+                            Skautské klubovny, noční přesuny a čistá roverská energie. Minimálně pět věcí nevyšlo
+                            podle plánu — a přesně proto to celé stálo za to.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">23.–25. října 2026</span>
+                            <span class="strip-meta">Pohořelice</span>
+                        </div>
+                        <h3>Elixír 2026</h3>
+                        <p>
+                            Workshopy, moje první lektorování na Elixíru a ten vzácný moment, kdy si z celostátního
+                            setkání odvezeš mnohem víc než jen popsaný blok poznámek.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">11. října 2026</span>
+                            <span class="strip-meta">Stará Boleslav</span>
+                        </div>
+                        <h3>Zvolení vedoucím střediska</h3>
+                        <p>
+                            Oficiální převzetí štafety ve Staré Boleslavi. Bez zbytečného patosu — spíš se suchým
+                            nadhledem nad tím, kolik tabulek, vizí a práce nás teď čeká.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Září 2026</span>
+                            <span class="strip-meta">Vysoké Tatry</span>
+                        </div>
+                        <h3>Na hraně (~2 300–2 400 m n. m.)</h3>
+                        <p>
+                            Ze Štrbského Plesa přes Vodopád Skok až k Capiemu plesu (plus Prosiecka dolina). Minulý
+                            týden jsem fotil svatbu na Zámku Ostrov v saku, tenhle se drápu do horské mlhy.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">5. září 2026</span>
+                            <span class="strip-meta">Slavonice</span>
+                        </div>
+                        <h3>Svatba na Zámku Ostrov</h3>
+                        <p>
+                            Celý den s foťákem v ruce uprostřed zámecké atmosféry. Momentky, které mluví samy za sebe
+                            i bez dlouhých komentářů.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">21. srpna 2026 · FB</span>
+                            <span class="strip-meta">Krkonoše</span>
+                        </div>
+                        <h3>Týden na chatě Sztams</h3>
+                        <p>
+                            „Krkonoše 2026 nejen s přáteli z gymnázia.“ Po všech táborech, krizích a zodpovědnosti
+                            týden čistého chaosu s osmi lidmi bez jediné funkce.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Srpen 2026</span>
+                            <span class="strip-meta">Záryby / Borek</span>
+                        </div>
+                        <h3>Noční astrofoto u Boreckého jezera</h3>
+                        <p>
+                            Sedět u vody uprostřed noci, lovit Mléčnou dráhu a Perseidy a vědět, že do ranního
+                            odjezdu zbývají tak tři hodiny spánku.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">1. srpna 2026 · FB</span>
+                            <span class="strip-meta">Tvořiště s.r.o.</span>
+                        </div>
+                        <h3>Město v kapse ve 3D</h3>
+                        <p>
+                            „Velká aktualizace 1.8.0 je tady: Město ve 3D a plynulejší zážitky!“ Jeden z těch momentů,
+                            kdy se měsíce kódu a ladění konečně dostanou mezi lidi.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">14. července 2026 · FB</span>
+                            <span class="strip-meta">Ztracené údolí</span>
+                        </div>
+                        <h3>Tábor v ČT &amp; osolené kafe</h3>
+                        <p>
+                            „Žijeme si na táboře v naprosté pohodě, však už o tom mluví i v ČT!“ Mezi reportáží do
+                            Zpráviček a rolí zdravotníka i osolené kafe jako táborová pomsta za britský čaj.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">29. června 2026 · FB</span>
+                            <span class="strip-meta">ÚHKT Praha</span>
+                        </div>
+                        <h3>Odběry krve s rovery</h3>
+                        <p>
+                            „V nemocniční praxi už jsem lidem podal víc krevních konzerv, než kolik se z mé vlastní
+                            krve stihlo vyrobit. Je na čase to skóre trochu vyrovnat.“
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">27. května 2026 · FB</span>
+                            <span class="strip-meta">Darujme.cz</span>
+                        </div>
+                        <h3>Aby mohli kluci a holky na tábor</h3>
+                        <p>
+                            „Pro nezapomenutelné zážitky, skutečné hodnoty a opravdová přátelství bez ohledu na
+                            okolnosti. Protože si zaslouží dobrodružství na celý život.“
+                        </p>
+                    </article>
+
+                    <article class="memory-card ">
+                        <div class="memory-top">
+                            <span class="mono-badge">16. května 2026 · FB</span>
+                            <span class="strip-meta">Taekwon-Do ITF</span>
+                        </div>
+                        <h3>8. Dan Mistra Vládi Machoty</h3>
+                        <p class="memory-quote">
+                            „Taekwon-Do není jen o technice, je to o síle ducha. Děkuji, že nás učíš dívat se na svět
+                            (i na umění sebeobrany) srdcem.“
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Květen 2026</span>
+                            <span class="strip-meta">Nemocniční praxe</span>
+                        </div>
+                        <h3>První reálný exitus na interně</h3>
+                        <p>
+                            Moment, kdy přestaneš být jen studentem s teorií v hlavě a poprvé u toho reálně stojíš.
+                            Žádný „cool“ příběh — jen ticho, realita a obrovský respekt k lidskému životu.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">18. dubna 2026 · FB</span>
+                            <span class="strip-meta">Tvořiště s.r.o.</span>
+                        </div>
+                        <h3>Walk of Art III Flora Nova</h3>
+                        <p>
+                            Foto &amp; video z vernisáže pod hlavičkou Tvořiště — další spolupráce, kde se potkala
+                            kreativita s produkcí.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">Jaro/Léto 2026</span>
+                            <span class="strip-meta">Zákulisí</span>
+                        </div>
+                        <h3>Režim „3–4 hodiny spánku“</h3>
+                        <p>
+                            Ráno nemocnice, odpoledne Tvořiště a weby, večer Taekwon-Do nebo klubovna, v noci
+                            Lightroom. Realita za oponou, která občas bolí, ale pořád mě neskutečně baví.
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">24. ledna 2026 · FB</span>
+                            <span class="strip-meta">Milník</span>
+                        </div>
+                        <h3>Dvacet let (a 116 let skautingu)</h3>
+                        <p class="memory-quote">
+                            „Dne 24. ledna před 116 lety bylo v Birminghamu vyhlášeno skautské hnutí. Přesně před
+                            rokem proběhl můj maturitní ples. No a já letos dosáhl milníku: 20!“
+                        </p>
+                    </article>
+
+                    <article class="memory-card">
+                        <div class="memory-top">
+                            <span class="mono-badge">20. ledna 2024</span>
+                            <span class="strip-meta">Bonus z archivu</span>
+                        </div>
+                        <h3>2. stupeň Lvího skauta</h3>
+                        <p>
+                            Jeden z těch archivních milníků, ke kterému se rád vracím — připomínka čtrnáctileté
+                            cesty i závazek do dalších let.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="bucket-invite" style="margin-top: 1.25rem; margin-bottom: 0;">
+                    <p>
+                        <strong>Další střípky najdeš živě na sítích:</strong> fotky z akcí, krátké postřehy z běhu
+                        dne i články pro skautská média.
+                    </p>
+                    <div class="bucket-invite-actions">
+                        <a href="https://instagram.com/vena.vapi" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary btn-sm">Instagram @vena.vapi</a>
+                        <a href="https://www.threads.net/@vena.vapi" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary btn-sm">Threads</a>
+                        <a href="https://www.facebook.com/profile.php?id=100086785827439" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary btn-sm">Facebook</a>
+                        <a href="https://vaclavpi.zonerama.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary btn-sm">Zonerama</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Václav Pisinger (VaPi)</p>
+            <p class="footer-sub">Brandýs nad Labem – Stará Boleslav</p>
+        </footer>
+    </div>
+
+    <script>
+        // Theme toggle (shared key with index.html)
+        (function () {
+            const root = document.documentElement;
+            const toggle = document.getElementById('theme-toggle');
+            const saved = localStorage.getItem('vapi-theme');
+
+            if (saved === 'light' || saved === 'dark') {
+                root.setAttribute('data-theme', saved);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                root.setAttribute('data-theme', 'light');
+            }
+
+            if (toggle) {
+                toggle.addEventListener('click', function () {
+                    const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+                    const next = current === 'light' ? 'dark' : 'light';
+                    root.setAttribute('data-theme', next);
+                    localStorage.setItem('vapi-theme', next);
+                });
+            }
+        })();
+
+        // Category filter
+        (function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const docBlocks = document.querySelectorAll('.doc-block');
+
+            filterBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const target = btn.getAttribute('data-filter');
+                    filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+                    btn.classList.add('is-active');
+
+                    docBlocks.forEach(function (block) {
+                        if (target === 'all' || block.getAttribute('data-cat') === target) {
+                            block.classList.remove('is-hidden');
+                        } else {
+                            block.classList.add('is-hidden');
+                        }
+                    });
+                });
+            });
+        })();
+
+        // Interactive Bucket List 2027 (persisted in localStorage)
+        (function () {
+            const STORAGE_KEY = 'vapi-bucket-2027';
+            const items = document.querySelectorAll('.bucket-item');
+            const countEl = document.getElementById('bucket-count');
+            const fillEl = document.getElementById('bucket-progress-fill');
+            const resetBtn = document.getElementById('bucket-reset');
+
+            let state = {};
+            try {
+                state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
+            } catch (e) {
+                state = {};
+            }
+
+            function render() {
+                let doneCount = 0;
+                items.forEach(function (item) {
+                    const id = item.getAttribute('data-id');
+                    const isDone = Boolean(state[id]);
+                    item.classList.toggle('is-done', isDone);
+                    item.setAttribute('aria-pressed', isDone ? 'true' : 'false');
+                    if (isDone) doneCount++;
+                });
+
+                const total = items.length;
+                const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+                if (countEl) countEl.textContent = doneCount + ' / ' + total + ' splněno';
+                if (fillEl) fillEl.style.width = pct + '%';
+            }
+
+            items.forEach(function (item) {
+                item.addEventListener('click', function () {
+                    const id = item.getAttribute('data-id');
+                    state[id] = !state[id];
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+                    render();
+                });
+            });
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function () {
+                    state = {};
+                    localStorage.removeItem(STORAGE_KEY);
+                    render();
+                });
+            }
+
+            render();
+        })();
+
+        // Reading progress bar
+        (function () {
+            const bar = document.getElementById('reading-progress');
+            if (!bar) return;
+            window.addEventListener('scroll', function () {
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+                bar.style.width = pct + '%';
+            }, { passive: true });
+        })();
+
+        // Random memory spotlight
+        (function () {
+            const btn = document.getElementById('random-memory-btn');
+            const cards = document.querySelectorAll('.memory-card');
+            if (!btn || !cards.length) return;
+            let lastIdx = -1;
+
+            btn.addEventListener('click', function () {
+                cards.forEach(function (c) { c.classList.remove('is-spotlight'); });
+                let idx = Math.floor(Math.random() * cards.length);
+                if (cards.length > 1 && idx === lastIdx) {
+                    idx = (idx + 1) % cards.length;
+                }
+                lastIdx = idx;
+                const target = cards[idx];
+                target.classList.add('is-spotlight');
+                target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        })();
+    </script>
+</body>
+
+</html>

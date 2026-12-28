@@ -20,10 +20,19 @@
     <meta property="og:description"
         content="Vyprávění Já a skauting (aneb Paměti muže, který chtěl původně odejít po týdnu), Bucket List 2027, vzpomínky z cest a střípky ze sítí.">
     <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-27T10:00:00+01:00">
+    <meta property="article:modified_time" content="2026-12-28T11:45:00+01:00">
+    <meta property="article:author" content="https://vaclavpi.github.io/">
+    <meta property="article:section" content="Osobní zápisky">
+    <meta property="article:tag" content="Skauting">
+    <meta property="article:tag" content="Bucket List 2027">
+    <meta property="article:tag" content="Taekwon-Do ITF">
     <meta property="og:url" content="https://vaclavpi.github.io/myslenky.html">
     <meta property="og:image" content="https://vaclavpi.github.io/vapi2026.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Václav Pisinger (VaPi) – Myšlenky a zápisky">
     <meta property="og:locale" content="cs_CZ">
 
     <meta name="twitter:card" content="summary_large_image">
@@ -31,6 +40,7 @@
     <meta name="twitter:description"
         content="Vyprávění Já a skauting, Bucket List 2027, vzpomínky z cest a střípky ze sítí.">
     <meta name="twitter:image" content="https://vaclavpi.github.io/vapi2026.jpg">
+    <meta name="twitter:image:alt" content="Václav Pisinger (VaPi) – Myšlenky a zápisky">
 
     <link rel="icon" type="image/jpeg" href="vapi2026.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,7 +79,11 @@
           "image": "https://vaclavpi.github.io/vapi2026.jpg",
           "inLanguage": "cs",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-28",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://vaclavpi.github.io/myslenky.html"
+          },
           "author": {
             "@type": "Person",
             "@id": "https://vaclavpi.github.io/#person",
@@ -149,12 +163,13 @@
         </header>
 
         <!-- Category Filter -->
-        <div class="filter-bar" role="tablist" aria-label="Filtr dokumentů">
-            <button class="filter-btn is-active" type="button" data-filter="all">Vše</button>
-            <button class="filter-btn" type="button" data-filter="skauting">Já &amp; Skauting</button>
-            <button class="filter-btn" type="button" data-filter="bucket">Bucket List 2027</button>
-            <button class="filter-btn" type="button" data-filter="vzpominky">Vzpomínky &amp; Ze sítí</button>
-        </div>
+        <nav class="filter-bar" aria-label="Filtr dokumentů">
+            <a href="myslenky.html" class="filter-btn is-active" data-filter="all">Vše</a>
+            <a href="myslenky.html?sekce=skauting" class="filter-btn" data-filter="skauting">Já &amp; Skauting</a>
+            <a href="myslenky.html?sekce=bucket" class="filter-btn" data-filter="bucket">Bucket List 2027</a>
+            <a href="myslenky.html?sekce=vzpominky" class="filter-btn" data-filter="vzpominky">Vzpomínky &amp; Ze
+                sítí</a>
+        </nav>
 
         <main>
             <!-- 01: Já & Skauting -->
@@ -741,7 +756,7 @@
 
                     <div class="bucket-progress-wrap">
                         <div class="bucket-progress-top">
-                            <span id="bucket-count" class="bucket-count">0 / 30 splněno</span>
+                            <span id="bucket-count" class="bucket-count">0 / 31 splněno</span>
                             <button id="bucket-reset" class="bucket-reset" type="button">Resetovat výběr</button>
                         </div>
                         <div class="progress-track" aria-hidden="true">
@@ -856,7 +871,7 @@
                         <div class="bucket-group">
                             <div class="bucket-group-header">
                                 <h3 class="bucket-group-title">Východy a západy slunce a výzvy</h3>
-                                <span class="bucket-group-count">8 výzev</span>
+                                <span class="bucket-group-count">9 výzev</span>
                             </div>
                             <div class="bucket-grid">
                                 <button class="bucket-item" type="button" data-id="bl-8">
@@ -972,6 +987,20 @@
                                         <span class="bucket-title">Skočit do pořádně ledové vody venku v přírodě</span>
                                         <span class="bucket-desc">Ne doma ve sprše, ale normálně do řeky nebo horského
                                             potoka.</span>
+                                    </span>
+                                </button>
+                                <button class="bucket-item" type="button" data-id="bl-31">
+                                    <span class="bucket-check" aria-hidden="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12" />
+                                        </svg>
+                                    </span>
+                                    <span class="bucket-content">
+                                        <span class="bucket-title">Ranní svítání na Sněžce</span>
+                                        <span class="bucket-desc">Výstup na nejvyšší horu ČR ještě za tmy, východ slunce
+                                            nad Krkonošemi a teplý čaj z termosky.</span>
                                     </span>
                                 </button>
                             </div>
@@ -1622,26 +1651,64 @@
             }
         })();
 
-        // Category filter
+        // Category filter with shareable URLs (?sekce=... & #...)
         (function () {
             const filterBtns = document.querySelectorAll('.filter-btn');
             const docBlocks = document.querySelectorAll('.doc-block');
+            const validTargets = ['all', 'skauting', 'bucket', 'vzpominky'];
+
+            function applyFilter(target, updateUrl) {
+                const active = validTargets.indexOf(target) !== -1 ? target : 'all';
+
+                filterBtns.forEach(function (b) {
+                    const isMatch = b.getAttribute('data-filter') === active;
+                    b.classList.toggle('is-active', isMatch);
+                    if (isMatch) {
+                        b.setAttribute('aria-current', 'page');
+                    } else {
+                        b.removeAttribute('aria-current');
+                    }
+                });
+
+                docBlocks.forEach(function (block) {
+                    if (active === 'all' || block.getAttribute('data-cat') === active) {
+                        block.classList.remove('is-hidden');
+                    } else {
+                        block.classList.add('is-hidden');
+                    }
+                });
+
+                if (updateUrl && window.history && window.history.replaceState) {
+                    const nextUrl = active === 'all' ? 'myslenky.html' : 'myslenky.html?sekce=' + active;
+                    window.history.replaceState(null, '', nextUrl);
+                }
+            }
+
+            function getInitialFilter() {
+                const params = new URLSearchParams(window.location.search);
+                const fromQuery = params.get('sekce');
+                if (fromQuery && validTargets.indexOf(fromQuery) !== -1) {
+                    return fromQuery;
+                }
+                const fromHash = (window.location.hash || '').replace('#', '');
+                if (fromHash && validTargets.indexOf(fromHash) !== -1) {
+                    return fromHash;
+                }
+                return 'all';
+            }
 
             filterBtns.forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    const target = btn.getAttribute('data-filter');
-                    filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
-                    btn.classList.add('is-active');
-
-                    docBlocks.forEach(function (block) {
-                        if (target === 'all' || block.getAttribute('data-cat') === target) {
-                            block.classList.remove('is-hidden');
-                        } else {
-                            block.classList.add('is-hidden');
-                        }
-                    });
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    applyFilter(btn.getAttribute('data-filter'), true);
                 });
             });
+
+            window.addEventListener('popstate', function () {
+                applyFilter(getInitialFilter(), false);
+            });
+
+            applyFilter(getInitialFilter(), false);
         })();
 
         // Interactive Bucket List 2027 (persisted in localStorage)
